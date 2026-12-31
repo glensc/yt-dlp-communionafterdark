@@ -1,1 +1,8 @@
+*.egg-info/
+*.pyc
+*.pyo
+.eggs/
 /.idea/
+__pycache__/
+build/
+dist/
