@@ -12,6 +12,11 @@ class CommunionAfterDarkIE(InfoExtractor):
     IE_DESC = 'Communion After Dark'
     _VALID_URL = r'https?://(?:www\.)?communionafterdark\.com/(?P<id>[^/?#]+)'
 
+    _TESTS = [{
+        'url': 'https://www.communionafterdark.com/episode',
+        'only_matching': True,
+    }]
+
     def _real_extract(self, url):
         display_id = self._match_id(url)
         webpage = self._download_webpage(url, display_id)
